@@ -47,6 +47,50 @@ Welcome to the 7376212IT139 wiki!
     Output can also be displayed on web browser.
 ![Screenshot (104)](https://github.com/gokul-rains/7376212IT139/assets/141919853/56a1db24-9c6f-4874-9a22-58f311721362)
 
+10. Sign up to docker hub and open the docker desktop.
+![Screenshot (106)](https://github.com/gokul-rains/7376212IT139/assets/141919853/f2de381f-211b-4628-9d52-cea18bdfc999)
+
+11. Create a Docker file and create an image using "docker build name ." command.
+![Screenshot (107)](https://github.com/gokul-rains/7376212IT139/assets/141919853/9a0b2afe-b451-4e55-b224-2c0f1cd90460)
+
+12. Used "docker images" to check number of images and their size.
+![Screenshot (108)](https://github.com/gokul-rains/7376212IT139/assets/141919853/118637e8-9fbb-4403-9737-cec174fbc6e3)
+
+13. Use "docker build -t name-multistage ." to create image of small size.
+![Screenshot (110)](https://github.com/gokul-rains/7376212IT139/assets/141919853/bb056556-152f-438b-a70e-6dcb52ae3e63)
+
+14.Use "docker tag name username/golang" to change the name of the image.
+
+15.Use "docker push username.golang" to push the images to the docker desktop.
+![Screenshot (111)](https://github.com/gokul-rains/7376212IT139/assets/141919853/64ea7547-a032-4b9a-b7f9-fabf7b3400c7)
+![Screenshot (112)](https://github.com/gokul-rains/7376212IT139/assets/141919853/cfe2c2a8-1105-4b83-9fae-218013e32989)
+
+16. Use "git init" command to initialize the empty repository 
+
+17. Use "git add ." and "git commit -message" to commit the files to git repository.
+![Screenshot (113)](https://github.com/gokul-rains/7376212IT139/assets/141919853/3ed5a330-f899-450b-8225-b3122bd3822a)
+
+
+18. Use "git remote add origin url" to set the git repository to action.
+
+19. Use "git branch -M main" to change the branch.
+
+20. Use "git push -u origin main" to push the files to the git hub.
+![Screenshot (114)](https://github.com/gokul-rains/7376212IT139/assets/141919853/f49e039e-3ab2-401c-8ff4-195f0853ea39)
+![Screenshot (115)](https://github.com/gokul-rains/7376212IT139/assets/141919853/c0c5a2ae-489b-460e-966f-b7fb228b16f2)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
