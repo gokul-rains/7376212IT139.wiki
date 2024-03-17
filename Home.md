@@ -22,6 +22,14 @@ Welcome to the 7376212IT139 wiki!
 ![Screenshot (87)](https://github.com/gokul-rains/7376212IT139/assets/141919853/767b7bc2-2086-4b61-bc29-2a5bf196fdf5)
 ![Screenshot (88)](https://github.com/gokul-rains/7376212IT139/assets/141919853/41014093-4044-4fad-af92-6428e114c6d8)
 
+7. Write hello world program using go language.
+  Run the code using "go run hello.go" command
+![Screenshot (92)](https://github.com/gokul-rains/7376212IT139/assets/141919853/707a1503-84b9-4f7e-9e12-e12cd045ea58)
+  Create exe file using "go build hello.go" command
+![Screenshot (93)](https://github.com/gokul-rains/7376212IT139/assets/141919853/ab24e4b5-dc08-40a1-bd38-377a52e41b11)
+
+
+
 
 
 
