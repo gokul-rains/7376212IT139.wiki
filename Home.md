@@ -17,6 +17,7 @@ Welcome to the 7376212IT139 wiki!
 5. Installed the extension of Go in Vs code.
 ![Screenshot (83)](https://github.com/gokul-rains/7376212IT139/assets/141919853/daefc506-483f-4001-a703-b2842226bc7b)
 
+
 6. Download and install Docker desktop.
 ![Screenshot (82)](https://github.com/gokul-rains/7376212IT139/assets/141919853/fbca51e7-5252-4d67-bfaf-94f9e0739d13)
 ![Screenshot (87)](https://github.com/gokul-rains/7376212IT139/assets/141919853/767b7bc2-2086-4b61-bc29-2a5bf196fdf5)
