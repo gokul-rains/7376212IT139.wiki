@@ -29,6 +29,23 @@ Welcome to the 7376212IT139 wiki!
   Create exe file using "go build hello.go" command
 ![Screenshot (93)](https://github.com/gokul-rains/7376212IT139/assets/141919853/ab24e4b5-dc08-40a1-bd38-377a52e41b11)
 
+8. Use the "go mod init hellogohttp/m/v2" to create mod file.
+![Screenshot (96)](https://github.com/gokul-rains/7376212IT139/assets/141919853/9f29126c-14d0-4a19-899f-d6d4ce3b369a)
+
+9. Created code for request using unique word and get the response in a web browser or Postman.
+   executed the code to get the url.
+![Screenshot (97)](https://github.com/gokul-rains/7376212IT139/assets/141919853/b09a6c2c-a731-46fa-9b9c-d01fd516ae2b)
+  paste the url in Postman and get the response
+![Screenshot (98)](https://github.com/gokul-rains/7376212IT139/assets/141919853/704e4520-fafd-4bff-85a3-178fa7c98a53)
+  create multiple request and response.
+![Screenshot (102)](https://github.com/gokul-rains/7376212IT139/assets/141919853/c714f407-f537-46ac-8acc-4afdaad8aaa9)
+  response is displayed based on request.
+![Screenshot (103)](https://github.com/gokul-rains/7376212IT139/assets/141919853/81e6c9a2-00d1-4294-8c3f-4056c078ba58)
+![Screenshot (105)](https://github.com/gokul-rains/7376212IT139/assets/141919853/fa7e453e-6a4b-4e0b-a709-e20f7c1c3613)
+  Output can also be displayed on web browser.
+![Screenshot (104)](https://github.com/gokul-rains/7376212IT139/assets/141919853/56a1db24-9c6f-4874-9a22-58f311721362)
+
+
 
 
 
