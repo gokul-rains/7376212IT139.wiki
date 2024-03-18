@@ -1,4 +1,4 @@
-Welcome to the 7376212IT139 wiki!
+ONE CREDIT : GO LANGUAGE
 
 1. Created a new GitHub repository named after my register number:
 ![Screenshot (94)](https://github.com/gokul-rains/7376212IT139/assets/141919853/facac0d9-3c84-48eb-88dc-067e20bec515)
